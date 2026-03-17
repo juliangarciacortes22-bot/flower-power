@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | Flower Power</title>
+
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-beta/css/bootstrap.min.css">
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+    <a class="navbar-brand" href="index.html">
+      <img src="img/logo.jpg" alt="Flower Power logo" height="58" width="200">
+    </a>
+
+    <div class="ml-auto">
+      <a class="btn btn-outline-primary" href="login.html">Login</a>
+    </div>
+  </nav>
+
+  <div class="container" style="margin-top:120px;">
+    <div class="row justify-content-center">
+      <div class="col-md-7 col-lg-6">
+        <div class="card shadow-sm">
+          <div class="card-body">
+
+            <h3 class="text-center mb-4">Create your account</h3>
+
+            <!-- IMPORTANT: Submit to PHP via localhost -->
+            <form action="backend/register.php" method="POST">
+
+              <div class="form-row">
+                <div class="form-group col-md-6">
+                  <label for="First_Name">First Name</label>
+                  <input type="text" class="form-control" id="First_Name" name="First_Name" required>
+                </div>
+
+                <div class="form-group col-md-6">
+                  <label for="last_Name">Last Name</label>
+                  <input type="text" class="form-control" id="last_Name" name="last_Name" required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="d-block">Gender</label>
+
+                <div class="form-check form-check-inline">
+                  <input class="form-check-input" type="radio" name="gender" id="male" value="Male" required>
+                  <label class="form-check-label" for="male">Male</label>
+                </div>
+
+                <div class="form-check form-check-inline">
+                  <input class="form-check-input" type="radio" name="gender" id="female" value="Female">
+                  <label class="form-check-label" for="female">Female</label>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="EMAIL">Email</label>
+                <input type="email" class="form-control" id="EMAIL" name="EMAIL" required>
+              </div>
+
+              <div class="form-group">
+                <label for="Phone">Phone</label>
+                <input type="tel" class="form-control" id="Phone" name="Phone" required>
+              </div>
+
+              <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" class="form-control" id="password" name="password" required>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block mt-3">
+                Register
+              </button>
+
+              <p class="text-center mt-3 mb-0" style="font-size:14px;">
+                Already have an account? <a href="login.html">Login here</a>
+              </p>
+
+            </form>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.11.0/umd/popper.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-beta/js/bootstrap.min.js"></script>
+
+</body>
+</html>
